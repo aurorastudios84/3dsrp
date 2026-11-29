@@ -50,6 +50,9 @@ Guest Wi-Fi/client isolation can prevent devices reaching each other. Network
 or firewall policies can still restrict connectivity even though the Windows app
 itself does not require elevation.
 
+For the account-ID format and the separate console code, see the
+[account ID and pairing reference](docs/PAIRING.md).
+
 ## Updating and saved pairings
 
 Handheld settings remain under `/3ds/n3ds-remoteplay/` (standalone) or
